@@ -184,12 +184,13 @@ pip install tensorflow==2.20.0 gymnasium==1.2.0
 
 ### Yazılım Sürümleri
 
-| Defterler | Kayıtlı Çıktıların Alındığı Ortam | İlk Hücrede Sabitlenen Ek Paketler |
+| Defterler | Kayıtlı Çıktıların Alındığı Ortam | İlk Hücrede Sabitlenen Paketler |
 |---|---|---|
-| `kredi_karsi_olgusal.ipynb`, `kitap_elestirisi.ipynb` | Python 3.13, PyTorch 2.16.0, LightGBM 4.7.0, dice-ml 0.12, scikit-learn 1.10.0, SciPy 1.18.1, NumPy 2.6.0, pandas 3.1.2 | `dice-ml==0.12`, `ucimlrepo==0.0.7` |
+| `kredi_karsi_olgusal.ipynb` | Python 3.13, PyTorch 2.16.0, LightGBM 4.7.0, dice-ml 0.12, scikit-learn 1.10.0, NumPy 2.6.0, pandas 3.1.2 | `torch==2.16.0+cpu`, `lightgbm==4.7.0`, `dice-ml==0.12`, `ucimlrepo==0.0.7` |
+| `kitap_elestirisi.ipynb` | Python 3.13, PyTorch 2.16.0, scikit-learn 1.10.0, SciPy 1.18.1, NumPy 2.6.0, pandas 3.1.2 | `torch==2.16.0+cpu` |
 | `proje_ornekleri.ipynb` | Python 3.13, TensorFlow 2.20.0, gymnasium 1.2.0, scikit-learn 1.7.2, NumPy 2.2.6 | `gymnasium==1.2.0` |
 
-> Colab'daki ön kurulu PyTorch/TensorFlow sürümleri yerel ortamdan farklıysa kayan nokta yuvarlaması nedeniyle sonuçlarda küçük farklar görülebilir.
+> Sabitlenmeyen paketler (TensorFlow, scikit-learn, NumPy, pandas) Colab'daki sürümleriyle çalışır; bu sürümler tablodakinden farklıysa kayan nokta yuvarlaması nedeniyle sonuçlarda küçük farklar görülebilir.
 
 ---
 
